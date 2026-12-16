@@ -19,7 +19,7 @@ jobs:
       - name: Build
         run: |
           yes | sdkmanager --licenses || true
-          unzip -q ScreenTranslator.zip
+          unzip -q ScreenTranslator?*.zip
           cd ScreenTranslator
           gradle assembleDebug --no-daemon
       - uses: softprops/action-gh-release@v2
